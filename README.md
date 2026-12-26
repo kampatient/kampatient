@@ -53,4 +53,4 @@ Building privacy-first, deterministic desktop software for Apple Silicon in **Sw
 - **Product Updates:** [ATHENA for macOS on LinkedIn](https://www.linkedin.com/company/athena-for-macos/)
 - **Personal Profile:** [Kamyar Honarmandi on LinkedIn](https://www.linkedin.com/in/kamyarhonarmandi/)
 - **Documentation & Privacy Policy:** [kampatient.github.io/athena-support](https://kampatient.github.io/athena-support/)
-- **Email:** `kampatient@outlook.com`
+- **ATHENA Inquiries & Collaborations:** `athena.project.partners@gmail.com`
